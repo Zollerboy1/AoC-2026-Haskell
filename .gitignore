@@ -1,0 +1,7 @@
+/day*.txt
+
+.vscode/
+.zed/
+
+.DS_Store
+.env
