@@ -8,3 +8,11 @@ To run a solution for a particular day (e.g. day 1), clone the repository and ru
 make getinput DAY=1
 runghc day1.hs
 ```
+
+The first command needs a `.env` file with your AoC session cookie:
+
+```bash
+AOC_SESSION=<your_aoc_session_cookie>
+```
+
+You can get the cookie by logging into your AoC account and inspecting the cookie in your browser.
